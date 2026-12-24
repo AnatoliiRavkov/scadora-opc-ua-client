@@ -1,0 +1,74 @@
+<h1 align="center">Scadora OPC UA Client</h1>
+
+<p align="center">
+  <b>Free OPC UA client for Windows 7–11</b><br>
+  Browse any OPC UA server, watch and chart its tags, write values and record history to CSV or SQLite. No installation.
+</p>
+
+<p align="center">
+  <a href="https://github.com/AnatoliiRavkov/scadora-opc-ua-client/releases/latest"><img src="https://img.shields.io/github/v/release/AnatoliiRavkov/scadora-opc-ua-client?label=version" alt="Latest version"></a>
+  <a href="https://github.com/AnatoliiRavkov/scadora-opc-ua-client/releases"><img src="https://img.shields.io/github/downloads/AnatoliiRavkov/scadora-opc-ua-client/total?label=downloads" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%207%E2%80%9311-0e7490" alt="Platform">
+  <img src="https://img.shields.io/badge/price-free-3C9A5F" alt="Free">
+</p>
+
+<p align="center">
+  <a href="https://scadora.app/tools/opc-ua-client/"><b>Website</b></a> ·
+  <a href="https://github.com/AnatoliiRavkov/scadora-opc-ua-client/releases/latest"><b>Download</b></a> ·
+  <a href="#на-русском"><b>На русском</b></a>
+</p>
+
+![Scadora OPC UA Client](docs/scadora-opc-ua-client.png)
+
+This repository hosts **downloads and release notes only**. Scadora OPC UA Client is free to use, including commercially.
+
+## Download
+
+Get `scadora-opc-ua-client-<version>-x86.zip` from **[Releases](https://github.com/AnatoliiRavkov/scadora-opc-ua-client/releases/latest)**, unpack it to any folder and run `ScadoraUaClient.exe`: there is nothing to install. It is a 32-bit program that runs on 32- and 64-bit Windows 7 SP1, 8.1, 10 and 11 with .NET Framework 4.8 (built into Windows 10 and 11). Every release lists the SHA-256 checksum; the archive includes THIRD-PARTY-NOTICES.txt. The file is not code-signed yet, so Windows SmartScreen may warn you: compare the checksum, then choose *More info → Run anyway*.
+
+## What it does
+
+- Several servers at once, a node tree with search by name and NodeId, OPC UA discovery (server, LDS, LDS-ME)
+- SignAndEncrypt connections with a certificate fingerprint check, user name and password or Anonymous
+- Monitor sheets with values, quality and source time; drag tags from the tree, copy them between sheets, paste NodeIds from a text list
+- Per-tag sampling interval, deadband and a warning when a tag has not been updated for a set time
+- Writing scalar values and single array elements; viewing and writing structures described by the server
+- Trend for up to eight tags with zoom and A/B cursors
+- Background recording of all sheets to CSV or SQLite, about one snapshot per second
+- Attributes, engineering unit and range of the selected tag; live events; connection diagnostics with read latency
+- Automatic reconnection and resubscription after a link loss. Writes are never repeated
+- Movable panels, saved layout, projects without passwords; English and Russian interface
+
+It is not a history or alarm client: reading history from the server (HDA) and acknowledging alarms are not supported.
+
+## First connection
+
+1. Choose **+ Server** and enter the address, or find the server with **Find UA**. For [Industrial OPC Bridge](https://github.com/AnatoliiRavkov/industrial-opc-bridge) on the same computer use `opc.tcp://127.0.0.1:4841/Modbus` and clear *SignAndEncrypt*.
+2. For an encrypted connection compare the SHA-256 fingerprint of the server certificate with the server administrator. If the server must trust the client first, export its certificate in **About**.
+3. Drag variables from the tree to the table. Double-click a row to write a value.
+
+## Feedback
+
+Found a bug or missing a feature? Open an **[issue](https://github.com/AnatoliiRavkov/scadora-opc-ua-client/issues)** with the version, the OPC UA server you connect to, what you did and what happened.
+
+## All Scadora repositories
+
+| | What it is |
+| --- | --- |
+| **[Scadora](https://github.com/AnatoliiRavkov/scadora-releases)** | Free SCADA and HMI for Windows: screen editor, PLC drivers, alarms, trends, web HMI |
+| **[Modbus Tools](https://github.com/AnatoliiRavkov/modbus-tools)** | Modbus master: poll and write devices over TCP, RTU and ASCII |
+| **[Modbus Simulator](https://github.com/AnatoliiRavkov/modbus-simulator)** | Modbus slave simulator: test a SCADA or a master without hardware |
+| **[Industrial OPC Bridge](https://github.com/AnatoliiRavkov/industrial-opc-bridge)** | OPC UA server for Modbus, Siemens S7, Omron, Mitsubishi, IEC 104, M-Bus and DLMS devices |
+| **[Scadora OPC UA Client](https://github.com/AnatoliiRavkov/scadora-opc-ua-client)** (this one) | OPC UA client: browse, monitor, chart and write tags of any OPC UA server |
+
+All tools: **[scadora.app/tools](https://scadora.app/tools/)**.
+
+---
+
+## На русском
+
+**Scadora OPC UA Client** — бесплатный клиент OPC UA для Windows 7–11: дерево узлов, таблицы тегов, график с курсорами, запись значений и массивов, архив в CSV и SQLite, переподключение после обрыва. Установка не нужна. Здесь лежат только файлы для скачивания и описания версий.
+
+- **Скачать:** [последняя версия](https://github.com/AnatoliiRavkov/scadora-opc-ua-client/releases/latest), страница на сайте — [scadora.app/ru/tools/opc-ua-client/](https://scadora.app/ru/tools/opc-ua-client/).
+- **Ошибки и пожелания:** [Issues](https://github.com/AnatoliiRavkov/scadora-opc-ua-client/issues), можно на русском.
+- **Другие программы:** [Scadora](https://github.com/AnatoliiRavkov/scadora-releases) (SCADA и HMI), [Modbus Tools](https://github.com/AnatoliiRavkov/modbus-tools), [Modbus Simulator](https://github.com/AnatoliiRavkov/modbus-simulator), [Industrial OPC Bridge](https://github.com/AnatoliiRavkov/industrial-opc-bridge).
