@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Free OPC UA client for Windows 7–11</b><br>
-  Browse any OPC UA server, watch and chart its tags, write values and record history to CSV or SQLite. No installation.
+  Browse any OPC UA server, watch and chart its tags, write values, read history, acknowledge alarms and get a shift report. No installation.
 </p>
 
 <p align="center">
@@ -33,13 +33,17 @@ Get `scadora-opc-ua-client-<version>-x86.zip` from **[Releases](https://github.c
 - Monitor sheets with values, quality and source time; drag tags from the tree, copy them between sheets, paste NodeIds from a text list
 - Per-tag sampling interval, deadband and a warning when a tag has not been updated for a set time
 - Writing scalar values and single array elements; viewing and writing structures described by the server
-- Trend for up to eight tags with zoom and A/B cursors
-- Background recording of all sheets to CSV or SQLite, about one snapshot per second
-- Attributes, engineering unit and range of the selected tag; live events; connection diagnostics with read latency
+- Trend for up to eight tags with zoom, A/B cursors, a common or separate Y scale, saving to PNG
+- Events and alarms journal with filters by server, severity and text; acknowledgement with a comment; CSV export
+- Recording of events and acknowledgements to SQLite, and a shift report: how many times each alarm occurred, how long it lasted, how soon it was acknowledged
+- Raw tag history from the server (Historical Access) on a trend and in a table
+- Calling object methods with simple scalar arguments
+- Background recording of all sheets to CSV or SQLite at an interval from 250 ms to one hour; SQLite recordings open right in the client
+- Attributes, engineering unit and range of the selected tag; connection diagnostics with read latency; stored trust in server certificates per address
 - Automatic reconnection and resubscription after a link loss. Writes are never repeated
 - Movable panels, saved layout, projects without passwords; English and Russian interface
 
-It is not a history or alarm client: reading history from the server (HDA) and acknowledging alarms are not supported.
+Not supported yet: processed history (averages, minimums, maximums) and methods with arrays or structures as arguments. Alarms and history need a server that provides them. Times in the journal, the archive and the shift report are in UTC.
 
 ## First connection
 
@@ -67,7 +71,7 @@ All tools: **[scadora.app/tools](https://scadora.app/tools/)**.
 
 ## На русском
 
-**Scadora OPC UA Client** — бесплатный клиент OPC UA для Windows 7–11: дерево узлов, таблицы тегов, график с курсорами, запись значений и массивов, архив в CSV и SQLite, переподключение после обрыва. Установка не нужна. Здесь лежат только файлы для скачивания и описания версий.
+**Scadora OPC UA Client** — бесплатный клиент OPC UA для Windows 7–11: дерево узлов, таблицы тегов, график с курсорами, запись значений и массивов, история с сервера, квитирование аварий и сводка смены, вызов методов, архив в CSV и SQLite, переподключение после обрыва. Установка не нужна. Здесь лежат только файлы для скачивания и описания версий.
 
 - **Скачать:** [последняя версия](https://github.com/AnatoliiRavkov/scadora-opc-ua-client/releases/latest), страница на сайте — [scadora.app/ru/tools/opc-ua-client/](https://scadora.app/ru/tools/opc-ua-client/).
 - **Ошибки и пожелания:** [Issues](https://github.com/AnatoliiRavkov/scadora-opc-ua-client/issues), можно на русском.
