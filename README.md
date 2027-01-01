@@ -33,6 +33,8 @@ Get `scadora-opc-ua-client-<version>-x86.zip` from **[Releases](https://github.c
 - Monitor sheets with values, quality and source time; drag tags from the tree, copy them between sheets, paste NodeIds from a text list
 - Per-tag sampling interval, deadband and a warning when a tag has not been updated for a set time
 - Writing scalar values and single array elements; viewing and writing structures described by the server
+- Group writing of 2 to 64 scalar tags of one server with a check of the current values before sending
+- A process diagram with indicators, pumps, valves and tanks; separate live trend windows; color thresholds
 - Trend for up to eight tags with zoom, A/B cursors, a common or separate Y scale, saving to PNG
 - Events and alarms journal with filters by server, severity and text; acknowledgement with a comment; CSV export
 - Recording of events and acknowledgements to SQLite, and a shift report: how many times each alarm occurred, how long it lasted, how soon it was acknowledged
@@ -64,6 +66,10 @@ Found a bug or missing a feature? Open an **[issue](https://github.com/AnatoliiR
 | **[Modbus Simulator](https://github.com/AnatoliiRavkov/modbus-simulator)** | Modbus slave simulator: test a SCADA or a master without hardware |
 | **[Industrial OPC Bridge](https://github.com/AnatoliiRavkov/industrial-opc-bridge)** | OPC UA server for Modbus, Siemens S7, Omron, Mitsubishi, IEC 104, M-Bus and DLMS devices |
 | **[Scadora OPC UA Client](https://github.com/AnatoliiRavkov/scadora-opc-ua-client)** (this one) | OPC UA client: browse, monitor, chart and write tags of any OPC UA server |
+| **[Scadora BACnet Explorer](https://github.com/AnatoliiRavkov/scadora-bacnet-explorer)** | BACnet/IP explorer: find controllers, read objects, check command priorities and schedules |
+| **[Scadora Meter Tools](https://github.com/AnatoliiRavkov/scadora-meter-tools)** | Meter reader for M-Bus and DLMS/COSEM, Wireless M-Bus telegram decoder |
+| **[Scadora Alarm Notifier](https://github.com/AnatoliiRavkov/scadora-alarm-notifier)** | Alarm messages from Modbus TCP and OPC UA tags to Telegram, e-mail and webhooks |
+| **[Scadora Suite](https://github.com/AnatoliiRavkov/scadora-suite)** | All seven tools in one archive, started from one window |
 
 All tools: **[scadora.app/tools](https://scadora.app/tools/)**.
 
@@ -75,4 +81,4 @@ All tools: **[scadora.app/tools](https://scadora.app/tools/)**.
 
 - **Скачать:** [последняя версия](https://github.com/AnatoliiRavkov/scadora-opc-ua-client/releases/latest), страница на сайте — [scadora.app/ru/tools/opc-ua-client/](https://scadora.app/ru/tools/opc-ua-client/).
 - **Ошибки и пожелания:** [Issues](https://github.com/AnatoliiRavkov/scadora-opc-ua-client/issues), можно на русском.
-- **Другие программы:** [Scadora](https://github.com/AnatoliiRavkov/scadora-releases) (SCADA и HMI), [Modbus Tools](https://github.com/AnatoliiRavkov/modbus-tools), [Modbus Simulator](https://github.com/AnatoliiRavkov/modbus-simulator), [Industrial OPC Bridge](https://github.com/AnatoliiRavkov/industrial-opc-bridge).
+- **Другие программы:** [Scadora](https://github.com/AnatoliiRavkov/scadora-releases) (SCADA и HMI), [Modbus Tools](https://github.com/AnatoliiRavkov/modbus-tools), [Modbus Simulator](https://github.com/AnatoliiRavkov/modbus-simulator), [Industrial OPC Bridge](https://github.com/AnatoliiRavkov/industrial-opc-bridge), [все инструменты](https://scadora.app/ru/tools/).
